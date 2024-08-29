@@ -75,10 +75,6 @@
 - **Key Content:** Feedback summary, specific comments, action items, and
   iterations.
 
-Here’s the updated section that you can place early on in the Top-Level
-Workflow Document to guide users on how to ask for documents and manage context
-size effectively:
-
 ## Managing Context Size and Requesting Documents
 
 **Objective:** To optimize the performance of Large Language Models (LLMs) by
