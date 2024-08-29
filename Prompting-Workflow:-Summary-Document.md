@@ -1,15 +1,19 @@
-# Summary Document
-- [Summary Document](#summary-document)
+# Table Of Contents
+
+<!--toc:start-->
+
+- [Table Of Contents](#table-of-contents)
   - [1. Overview](#1-overview)
     - [Purpose:](#purpose)
     - [When to Use:](#when-to-use)
-  - [2. Structure and Content](#2-structure-and-content)
-    - [2.1 Project Overview](#21-project-overview)
-    - [2.2 Key Decisions](#22-key-decisions)
-    - [2.3 Design Patterns and Best Practices](#23-design-patterns-and-best-practices)
-    - [2.4 Contextual Details](#24-contextual-details)
-    - [2.5 Dependencies and Interactions](#25-dependencies-and-interactions)
-    - [2.6 Next Steps](#26-next-steps)
+  - [2. Structure and Content](#2-structure-and-content) -
+  [2.1 Project Overview](#21-project-overview) -
+  [2.2 Key Decisions](#22-key-decisions) -
+  [2.3 Design Patterns and Best Practices](#23-design-patterns-and-best-practices) -
+  [2.4 Contextual Details](#24-contextual-details) -
+  [2.5 Dependencies and Interactions](#25-dependencies-and-interactions) -
+  [2.6 Next Steps](#26-next-steps)
+  <!--toc:end-->
 
 ## 1. Overview
 

@@ -7,10 +7,14 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
       "Prompting-Workflow.md",
-      "Prompting-Workflow:-Overview.md",
-      "Prompting-Workflow:-Summary-Document.md"
+      "Prompting-Workflow:-Summary-Document.md",
+      "Prompting-Workflow:-Task-Document.md",
+      "Prompting-Workflow:-Decision-Log.md",
+      "Prompting-Workflow:-Requirements-Specification-Document.md",
+      "Prompting-Workflow:-Implementation-Guide-Document.md",
+      "Prompting-Workflow:-Review-and-Feedback-Document.md",
+      "Prompting-Workflow:-Test-Plan-Document.md"
     ]
   },
   "separator": ":-",

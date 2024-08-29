@@ -1,4 +1,4 @@
-# Streamlined Workflow for Effective Project Management with LLMs
+# Table Of Contents
 
 <!--toc:start-->
 
