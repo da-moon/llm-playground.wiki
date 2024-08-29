@@ -7,7 +7,9 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Prompting-Workflow.md",
+      "Prompting-Workflow:-Streamlined-Workflow-for-Effective-Project-Management-with-LLMs.md"
     ]
   },
   "separator": ":-",
