@@ -418,6 +418,21 @@ graph TD;
 
 ### Step-by-Step Example:
 
+0. [ Optional ] : capture all documents and store them in git. For every
+   iteration, we would create a dedicated directory with all the required files
+
+```bash
+ITERATION="1"
+mkdir -p "prompts/iterations/${ITERATION}"
+touch "prompts/iterations/${ITERATION}/00-summary-doc.md"
+touch "prompts/iterations/${ITERATION}/01-task-doc.md"
+touch "prompts/iterations/${ITERATION}/02-decision-log.md"
+touch "prompts/iterations/${ITERATION}/03-requirements-spec.md"
+touch "prompts/iterations/${ITERATION}/04-implementation-guide.md"
+touch "prompts/iterations/${ITERATION}/05-review-feedback.md"
+touch "prompts/iterations/${ITERATION}/06-test-plan.md"
+```
+
 1. **Brainstorming Phase:**
 
    - **Action:** Start a new chat thread to brainstorm ideas and iterate on
