@@ -1,1 +1,0 @@
-Streamlined Workflow for Effective Project Management with LLMs
