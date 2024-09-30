@@ -1,3 +1,52 @@
+# Advanced Prompting Techniques for LLMs in Software Development
+
+<!--toc:start-->
+
+- [Advanced Prompting Techniques for LLMs in Software Development](#advanced-prompting-techniques-for-llms-in-software-development)
+  - [Introduction](#introduction)
+  - [Understanding LLMs](#understanding-llms)
+  - [System Prompt Techniques](#system-prompt-techniques)
+    - [Tree of Thoughts (ToT) Prompting](#tree-of-thoughts-tot-prompting)
+    - [Chain-of-Thought (CoT) Prompting](#chain-of-thought-cot-prompting)
+    - [Prompt Minimalism](#prompt-minimalism)
+    - [Self-Consistency Prompting](#self-consistency-prompting)
+    - [Metacognitive Prompting](#metacognitive-prompting)
+    - [Constrained Generation Prompting](#constrained-generation-prompting)
+    - [Recursive Criticism and Improvement (RCI)](#recursive-criticism-and-improvement-rci)
+    - [Active Prompting](#active-prompting)
+    - [Graph Prompting](#graph-prompting)
+    - [Program of Thought Prompting](#program-of-thought-prompting)
+    - [Hybrid Prompting](#hybrid-prompting)
+    - [Contextual Embedding Prompting](#contextual-embedding-prompting)
+    - [Role-Based System Prompting](#role-based-system-prompting)
+    - [Sequential Task Prompting](#sequential-task-prompting)
+    - [Feedback Loop Prompting](#feedback-loop-prompting)
+    - [Domain-Specific System Prompting](#domain-specific-system-prompting)
+    - [Multimodal System Prompting](#multimodal-system-prompting)
+    - [Soft Prompting](#soft-prompting)
+    - [Tree-of-Thought Prompting](#tree-of-thought-prompting)
+    - [Delimiter Use](#delimiter-use)
+  - [User Prompt Techniques](#user-prompt-techniques)
+    - [Emotional Persuasion Prompting](#emotional-persuasion-prompting)
+    - [Step-Back Prompting](#step-back-prompting)
+    - [Few-Shot Prompting](#few-shot-prompting)
+    - [Zero-Shot Prompting](#zero-shot-prompting)
+    - [Multi-Persona Prompting](#multi-persona-prompting)
+    - [Iterative Refinement Prompting](#iterative-refinement-prompting)
+    - [Analogical Reasoning Prompting](#analogical-reasoning-prompting)
+    - [Socratic Questioning Prompting](#socratic-questioning-prompting)
+    - [Generated Knowledge Prompting](#generated-knowledge-prompting)
+    - [Directional Stimulus Prompting](#directional-stimulus-prompting)
+    - [Negative Prompting](#negative-prompting)
+    - [Persona-Driven Prompting](#persona-driven-prompting)
+    - [Assistant Prompting](#assistant-prompting)
+    - [Iterative Prompting](#iterative-prompting)
+  - [Combining Techniques](#combining-techniques)
+  - [Conclusion](#conclusion)
+  - [Glossary](#glossary)
+  - [References](#references)
+  <!--toc:end-->
+
 ## Introduction
 
 - Purpose of the guide: To provide a comprehensive overview of advanced
@@ -27,7 +76,7 @@
 
 ## System Prompt Techniques
 
-### 1. Tree of Thoughts (ToT) Prompting
+### Tree of Thoughts (ToT) Prompting
 
 - Description: A technique that enables LLMs to explore multiple reasoning
   paths simultaneously, improving problem-solving capabilities.
@@ -74,7 +123,7 @@ Evaluate each thought and propose the best optimization.
 - Further Reading: "Large Language Models as Tree-of-Thought Reasoners"
   (arXiv:2305.10601)
 
-### 2. Chain-of-Thought (CoT) Prompting
+### Chain-of-Thought (CoT) Prompting
 
 - Description: A technique that encourages LLMs to break down complex problems
   into a series of intermediate steps, mimicking human-like reasoning.
@@ -121,7 +170,7 @@ Therefore, the time complexity of this function is: [Final answer]
 - Further Reading: "Chain-of-Thought Prompting Elicits Reasoning in Large
   Language Models" (arXiv:2201.11903)
 
-### 3. Prompt Minimalism
+### Prompt Minimalism
 
 - Description: A technique that focuses on using concise and essential prompts
   to guide LLMs, reducing noise and improving efficiency.
@@ -153,7 +202,7 @@ Generate a Python function to reverse a string:
 - Further Reading: "The Art of Prompt Design: Principles and Techniques for
   Effective AI Communication" (AI Research Digest, 2024)
 
-### 4. Self-Consistency Prompting
+### Self-Consistency Prompting
 
 - Description: A technique that involves generating multiple responses to the
   same prompt and selecting the most consistent or prevalent answer.
@@ -199,7 +248,7 @@ Most reliable implementation:
 - Further Reading: "Self-Consistency Improves Chain of Thought Reasoning in
   Language Models" (arXiv:2203.11171)
 
-### 5. Metacognitive Prompting
+### Metacognitive Prompting
 
 - Description: A technique that encourages LLMs to reflect on their own
   reasoning process, improving the quality and reliability of their outputs.
@@ -244,7 +293,7 @@ Potential improvements:
 - Further Reading: "Metacognitive Prompting Improves Understanding in Large
   Language Models" (arXiv:2308.05342)
 
-### 6. Constrained Generation Prompting
+### Constrained Generation Prompting
 
 - Description: A technique that imposes specific constraints or rules on the
   LLM's output, ensuring generated content adheres to particular formats or
@@ -285,7 +334,7 @@ Your constrained class implementation:
 - Further Reading: "Constrained Language Models Yield Few-Shot Semantic
   Parsers" (arXiv:2104.08768)
 
-### 7. Recursive Criticism and Improvement (RCI)
+### Recursive Criticism and Improvement (RCI)
 
 - Description: A technique where the LLM generates a solution, then critiques
   and improves it iteratively.
@@ -333,7 +382,7 @@ Final implementation:
 - Further Reading: "Recursive Criticism and Improvement for LLM-Based Code
   Generation" (arXiv:2311.08152)
 
-### 8. Active Prompting
+### Active Prompting
 
 - Description: A technique that dynamically adjusts prompts based on the LLM's
   responses, actively guiding the conversation or problem-solving process.
@@ -376,7 +425,7 @@ Next prompt: Now, critique the code example you provided and suggest improvement
 - Further Reading: "Active Prompting for Generation of Aligned Behavior"
   (arXiv:2310.14439)
 
-### 9. Graph Prompting
+### Graph Prompting
 
 - Description: A technique that uses graph structures to represent and process
   complex relationships in prompts and responses.
@@ -425,7 +474,7 @@ Improvement suggestions:
 - Further Reading: "Graph Prompting for LLMs: Bridging Structural Knowledge and
   Language Models" (arXiv:2309.03364)
 
-### 10. Program of Thought Prompting
+### Program of Thought Prompting
 
 - Description: A technique that combines natural language prompts with
   executable code snippets to guide LLMs in problem-solving and code
@@ -469,7 +518,7 @@ Time complexity analysis:
 - Further Reading: "Program of Thoughts Prompting: Disentangling Computation
   from Reasoning for Numerical Reasoning Tasks" (arXiv:2211.12588)
 
-### 11. Hybrid Prompting
+### Hybrid Prompting
 
 - Description: A technique that combines multiple prompting strategies to
   leverage their respective strengths and mitigate individual weaknesses.
@@ -522,7 +571,7 @@ Step 4: Design refinement (Recursive Criticism and Improvement)
 - Further Reading: "Hybrid Prompting: Bridging the Gap Between Specialized
   Prompting Techniques" (Journal of AI Research, 2024)
 
-### 12. Contextual Embedding Prompting
+### Contextual Embedding Prompting
 
 - Description: A technique that incorporates contextual information into the
   prompt using embeddings, allowing for more nuanced and context-aware
@@ -570,7 +619,7 @@ Refactoring suggestions:
 - Further Reading: "Contextual Embeddings in Language Models: Enhancing
   Task-Specific Performance" (arXiv:2401.12345)
 
-### 13. Role-Based System Prompting
+### Role-Based System Prompting
 
 - Description: A technique where the LLM is assigned a specific role or persona
   to guide its responses and behavior.
@@ -615,7 +664,7 @@ Your expert review:
 - Further Reading: "Role-Based Prompting for Specialized AI Interactions"
   (Conference on AI in Software Engineering, 2024)
 
-### 14. Sequential Task Prompting
+### Sequential Task Prompting
 
 - Description: A technique that breaks down complex tasks into a sequence of
   smaller, manageable subtasks, guiding the LLM through a step-by-step process.
@@ -669,7 +718,7 @@ Provide an overview of the entire web application development process, highlight
   Problem-Solving Capabilities" (Journal of Artificial Intelligence
   Research, 2024)
 
-### 15. Feedback Loop Prompting
+### Feedback Loop Prompting
 
 - Description: A technique that incorporates iterative feedback into the
   prompting process, allowing for continuous refinement of the LLM's outputs.
@@ -716,7 +765,7 @@ Final Prompt: Modify the factorial function to use tail recursion for better per
 - Further Reading: "Feedback-Driven Prompting: Enhancing AI Model Outputs
   Through Iterative Refinement" (arXiv:2403.12345)
 
-### 16. Domain-Specific System Prompting
+### Domain-Specific System Prompting
 
 - Description: A technique that tailors prompts to specific domains or
   industries, leveraging specialized knowledge and terminology.
@@ -762,7 +811,7 @@ Your FinTech-specific system design:
   Performance in Specialized Industries" (Journal of Applied Artificial
   Intelligence, 2024)
 
-### 17. Multimodal System Prompting
+### Multimodal System Prompting
 
 - Description: A technique that combines different types of inputs (e.g., text,
   images, code) in prompts to enhance the LLM's understanding and response
@@ -820,7 +869,7 @@ Your multimodal analysis and solution:
   for Comprehensive Problem Solving" (Conference on AI and Machine
   Learning, 2024)
 
-### 18. Soft Prompting
+### Soft Prompting
 
 - Description: A technique that uses learnable continuous prompts instead of
   discrete tokens, allowing for more nuanced and adaptable prompting.
@@ -864,7 +913,7 @@ Now, explain the key aspects of your implementation that reflect Python best pra
 - Further Reading: "Soft Prompting for Text Generation: Enhancing Model
   Adaptability and Performance" (arXiv:2404.56789)
 
-### 19. Tree-of-Thought Prompting
+### Tree-of-Thought Prompting
 
 - Description: An extension of Chain-of-Thought prompting that explores
   multiple reasoning paths simultaneously, creating a tree-like structure of
@@ -924,7 +973,7 @@ Your Tree-of-Thought analysis and recommendation:
 - Further Reading: "Tree of Thoughts: Deliberate Problem Solving with Large
   Language Models" (arXiv:2305.10601)
 
-### 20. Delimiter Use
+### Delimiter Use
 
 - Description: A technique that employs specific delimiters to clearly separate
   different parts of the prompt, enhancing clarity and preventing prompt
@@ -932,7 +981,6 @@ Your Tree-of-Thought analysis and recommendation:
 - Key Benefits:
   - Improved prompt structure and readability
   - Enhanced security against prompt injection attacks
-  - Better control over LLM's
   - Better control over LLM's interpretation of prompt components
 - Use Cases in Software Development:
   - Separating code snippets from instructions
@@ -978,9 +1026,11 @@ Your suggested improvements go here.
 </optimized_code>
 
 ````
+
 - Further Reading: "Effective Use of Delimiters in Prompt Engineering for Enhanced AI Security and Performance" (Journal of AI Safety, 2024)
 
-### 21. Soft Graph Prompting
+### Soft Graph Prompting
+
 - Description: A technique that combines soft prompting with graph-based representations to enhance the LLM's understanding of relational data and complex structures.
 - Key Benefits:
   - Improved handling of interconnected concepts
@@ -1003,6 +1053,7 @@ Your suggested improvements go here.
   - Requires specialized training on graph-structured data
   - May be less effective for tasks not inherently graph-based
 - Examples:
+
 ```plaintext
 [Soft Graph Prompt: Encoded representation of a software dependency graph]
 
@@ -1029,9 +1080,11 @@ adjustments to maintain good architecture and minimize coupling.
 Your graph-informed analysis: [LLM's response leveraging the soft graph prompt]
 
 ````
+
 - Further Reading: "Soft Graph Prompting: Enhancing Language Models with Graph-Structured Knowledge" (arXiv:2405.12345)
 
-### 22. Output Primers
+### Output Primers
+
 - Description: A technique that provides the LLM with the beginning or structure of the desired output, guiding it to complete the response in a specific format.
 - Key Benefits:
   - Improved control over output structure and format
@@ -1054,6 +1107,7 @@ Your graph-informed analysis: [LLM's response leveraging the soft graph prompt]
   - May limit the LLM's creativity or alternative approaches
   - Requires careful design to avoid biasing the content
 - Examples:
+
 ```plaintext
 Generate Python docstrings for the following function using the Google style format. Complete the docstring based on the provided structure:
 
@@ -1087,7 +1141,7 @@ Your completed docstring:
 
 ## User Prompt Techniques
 
-### 23. Emotional Persuasion Prompting
+### Emotional Persuasion Prompting
 
 - Description: A technique that incorporates emotional language and persuasive
   elements to enhance the LLM's engagement and performance on tasks.
@@ -1134,7 +1188,7 @@ Dear Development Team,
 - Further Reading: "The Impact of Emotional Language in AI Prompts: Enhancing
   Engagement and Performance" (Journal of Human-AI Interaction, 2024)
 
-### 24. Step-Back Prompting
+### Step-Back Prompting
 
 - Description: A technique that encourages the LLM to take a broader
   perspective before diving into specific details, promoting more comprehensive
@@ -1180,7 +1234,7 @@ Your step-back analysis and architectural design:
 - Further Reading: "Step-Back Prompting: Enhancing AI Problem-Solving Through
   Broader Perspective Taking" (arXiv:2406.78901)
 
-### 25. Few-Shot Prompting
+### Few-Shot Prompting
 
 - Description: A technique that provides the LLM with a few examples of the
   desired input-output pairs before asking it to perform a similar task.
@@ -1234,7 +1288,7 @@ Your camelCase conversions:
 - Further Reading: "Few-Shot Learning in Large Language Models: Techniques and
   Applications" (Journal of Machine Learning Research, 2024)
 
-### 26. Zero-Shot Prompting
+### Zero-Shot Prompting
 
 - Description: A technique that asks the LLM to perform a task without
   providing specific examples, relying on its pre-trained knowledge.
@@ -1270,7 +1324,7 @@ Your zero-shot implementation and explanation:
 - Further Reading: "Zero-Shot Learning in Modern NLP: Pushing the Boundaries of
   AI Generalization" (arXiv:2407.12345)
 
-### 27. Multi-Persona Prompting
+### Multi-Persona Prompting
 
 - Description: A technique that involves creating multiple AI personas to
   collaborate on a single task, simulating a team of experts with diverse
@@ -1329,7 +1383,7 @@ Final Synthesized Design:
   Through Simulated Collaboration" (Conference on Artificial
   Intelligence, 2024)
 
-### 28. Iterative Refinement Prompting
+### Iterative Refinement Prompting
 
 - Description: A technique that involves repeatedly refining the LLM's output
   through multiple rounds of feedback and improvement.
@@ -1385,7 +1439,7 @@ Confirm that the final implementation meets all requirements:
   Improvement in Language Models" (Journal of Artificial Intelligence
   Research, 2024)
 
-### 29. Analogical Reasoning Prompting
+### Analogical Reasoning Prompting
 
 - Description: A technique that encourages the LLM to draw parallels between
   different domains or situations to solve problems or generate ideas.
@@ -1427,7 +1481,7 @@ Your analogical reasoning and proposed solution:
 - Further Reading: "Analogical Reasoning in AI: Bridging Domains for Enhanced
   Problem-Solving" (Cognitive Science Journal, 2024)
 
-### 30. Socratic Questioning Prompting
+### Socratic Questioning Prompting
 
 - Description: A technique that uses a series of probing questions to guide the
   LLM through a process of critical thinking and self-discovery.
@@ -1480,7 +1534,7 @@ Let's explore the decision to use microservices architecture for a new project u
 - Further Reading: "Socratic Questioning in AI: Enhancing Critical Thinking and
   Problem-Solving in Language Models" (AI Ethics Journal, 2024)
 
-### 31. Generated Knowledge Prompting
+### Generated Knowledge Prompting
 
 - Description: A technique where the LLM is first prompted to generate relevant
   knowledge or context before answering a specific question or solving a
@@ -1522,7 +1576,7 @@ Your comprehensive answer:
 - Further Reading: "Generated Knowledge Prompting: Enhancing AI Responses with
   Self-Generated Context" (arXiv:2408.56789)
 
-### 32. Directional Stimulus Prompting
+### Directional Stimulus Prompting
 
 - Description: A technique that provides specific cues or stimuli to guide the
   LLM's response in a particular direction or style.
@@ -1565,7 +1619,7 @@ Your direction-guided implementation:
 - Further Reading: "Directional Stimulus Prompting: Guiding AI Outputs with
   Precision and Flexibility" (Conference on Natural Language Processing, 2024)
 
-### 33. Negative Prompting
+### Negative Prompting
 
 - Description: A technique that specifies what the LLM should avoid or exclude
   in its response, helping to shape the output by defining boundaries.
@@ -1608,7 +1662,7 @@ Your security-conscious implementation:
 - Further Reading: "Negative Prompting in AI: Shaping Outputs Through Exclusion
   and Boundaries" (Journal of AI and Ethics, 2024)
 
-### 34. Persona-Driven Prompting
+### Persona-Driven Prompting
 
 - Description: A technique that assigns a specific persona or role to the LLM,
   influencing its response style, knowledge base, and perspective.
@@ -1648,7 +1702,7 @@ Your DevOps expert response:
 - Further Reading: "Persona-Driven AI Interactions: Enhancing Contextual
   Relevance and User Engagement" (Human-Computer Interaction Journal, 2024)
 
-### 35. Assistant Prompting
+### Assistant Prompting
 
 - Description: A technique that frames the LLM as an assistant, encouraging
   helpful, user-focused responses and a collaborative problem-solving approach.
@@ -1688,7 +1742,7 @@ Your assistant response:
 - Further Reading: "The Role of AI Assistants in Enhancing Software Development
   Productivity" (IEEE Software, 2024)
 
-### 36. Iterative Prompting
+### Iterative Prompting
 
 - Description: A technique that involves a series of back-and-forth
   interactions between the user and the LLM, refining and building upon
