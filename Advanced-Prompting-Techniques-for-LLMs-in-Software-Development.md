@@ -1,5 +1,3 @@
-# Advanced Prompting Techniques for LLMs in Software Development
-
 ## Introduction
 
 - Purpose of the guide: To provide a comprehensive overview of advanced
